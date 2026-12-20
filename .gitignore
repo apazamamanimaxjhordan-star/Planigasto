@@ -1,0 +1,16 @@
+# Datos personales y entorno local
+finanzas.db
+*.db
+.env
+.env.*
+!.env.example
+.venv/
+node_modules/
+.netlify/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+.claude/
+.venv/requirements.instalado
+cuenta_prueba.txt
+.pytest_cache/

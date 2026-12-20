@@ -1,0 +1,32 @@
+# Identidad «Gastos, control de gastos»: los colores del logo.
+# Marino = tinta, petróleo = acción, esmeralda = lo que entra o va bien, oro = aviso, rojo = te pasaste.
+[theme]
+base = "light"
+primaryColor = "#0E6C74"
+backgroundColor = "#F4F7F8"
+secondaryBackgroundColor = "#EAF0F2"
+textColor = "#182448"
+borderColor = "#DCE4E8"
+baseRadius = "0.75rem"
+baseFontSize = 16
+showWidgetBorder = true
+font = "Poppins:https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap, sans-serif"
+headingFont = "Poppins, sans-serif"
+chartCategoricalColors = ["#0E6C74", "#00A884", "#182448", "#D7A25A", "#D64550", "#5B8DB8", "#8E6BB8", "#7C8799", "#B5835A"]
+redColor = "#D64550"
+greenColor = "#00896C"
+yellowColor = "#D7A25A"
+blueColor = "#0E6C74"
+
+[theme.sidebar]
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#EEF4F5"
+textColor = "#182448"
+primaryColor = "#0E6C74"
+borderColor = "#E3EAED"
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"

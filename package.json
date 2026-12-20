@@ -1,0 +1,17 @@
+﻿{
+  "name": "planificador-gastos",
+  "private": true,
+  "type": "module",
+  "description": "Planificador Inteligente de Gastos con IA (Web App + Netlify Functions).",
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs",
+    "test": "node --test tests-web/*.test.mjs"
+  },
+  "dependencies": {
+    "pdfjs-dist": "^5.5.207"
+  },
+  "devDependencies": {
+    "@netlify/functions": "^5.1.0"
+  }
+}

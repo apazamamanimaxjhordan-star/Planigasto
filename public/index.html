@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Gastos: control de gastos</title>
+  <link rel="icon" href="/assets/icono.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@20..48,400,0,0" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="mobile-bar">
+      <button id="btn-menu" class="icon-btn" type="button" aria-label="Abrir menú">
+        <span class="ms">menu</span>
+      </button>
+      <img src="/assets/logo.png" alt="Gastos" class="mobile-logo">
+      <button id="btn-reg-mobile" class="btn btn-primary btn-sm" type="button">
+        <span class="ms">add</span> Anotar
+      </button>
+    </header>
+
+    <div id="sidebar-backdrop" class="sidebar-backdrop hidden"></div>
+
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar-stripe" aria-hidden="true"></div>
+      <div class="sidebar-inner">
+        <div class="sidebar-brand">
+          <img src="/assets/logo.png" alt="Gastos">
+        </div>
+
+        <button id="btn-registrar" class="btn btn-primary btn-block" type="button">
+          <span class="ms">add</span> Registrar movimiento
+        </button>
+
+        <div class="sidebar-field">
+          <label for="sel-periodo">Mes que estás viendo</label>
+          <select id="sel-periodo" class="input"></select>
+        </div>
+
+        <nav class="sidebar-nav" id="sidebar-nav"></nav>
+
+        <div class="sidebar-footer">
+          <div id="sidebar-status" class="sidebar-status"></div>
+          <div id="sidebar-auth" class="sidebar-auth"></div>
+          <a href="/landing/" class="sidebar-landing-link" target="_blank" rel="noopener">
+            <span class="ms">open_in_new</span> Ver página de presentación
+          </a>
+        </div>
+      </div>
+    </aside>
+
+    <main class="main-wrap">
+      <div id="app-content" class="main-container">
+        <div class="loading-box">Cargando tus finanzas…</div>
+      </div>
+    </main>
+  </div>
+
+  <div id="toast-container" class="toast-container" aria-live="polite"></div>
+  <div id="modal-root" class="modal-backdrop hidden" role="dialog" aria-modal="true"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>
